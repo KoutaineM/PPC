@@ -1,0 +1,14 @@
+
+Installation: 
+
+# 1. create a venv (Python 3.11)
+python3.11 -m venv ./venv
+
+# 2. activate the venv
+source ./venv/bin/activate
+
+# 3. install dependencies
+pip install jupyter numpy ipykernel cplex==22.1.1.* docplex 
+
+# 4. setup docplex
+docplex config --upgrade /usr/local/ibm_cplex_studio_2211/
